@@ -4,10 +4,10 @@
 </p>
 
 <p align="center">
-<a href="#-about-me">About Me</a> ·
-<a href="#-proyectos-destacados">Proyectos</a> ·
-<a href="#-tech-stack">Tech Stack</a> ·
-<a href="#-contact">Contact</a>
+<a href="#-about-me--sobre-mí">About Me</a> ·
+<a href="#-featured-projects--proyectos-destacados">Proyectos</a> ·
+<a href="#-tech-stack--herramientas-técnicas">Tech Stack</a> ·
+<a href="#-contact--contacto">Contact</a>
 </p>
 
 ---
